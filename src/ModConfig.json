@@ -1,0 +1,28 @@
+{
+  "ModId": "sonicheroes.musicedit.dontinterruptmusicsh",
+  "ModName": "Dont Interrupt Music",
+  "ModAuthor": "Yenilmez99",
+  "ModVersion": "2.0.0",
+  "ModDescription": "Using TeamBlast Will No Longer Interrupt Stage Music!",
+  "ModDll": "",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "SH_DontInterruptMusic.dll",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "",
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 578853
+    }
+  },
+  "IsUniversalMod": false,
+  "ModDependencies": [],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "tsonic_win.exe"
+  ],
+  "ProjectUrl": ""
+}
